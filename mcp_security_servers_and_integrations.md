@@ -24,6 +24,7 @@ For MCP-aware scanners, gateways, and hardening utilities that do not wrap a ven
 
 | Server / project | Role | Summary | Last updated |
 | --- | --- | --- | --- |
+| [z99wE/soloknuckle](https://github.com/z99wE/soloknuckle) | Local production-hygiene gate (secret scanning, command firewall, test-quality scoring) exposed via MCP tools | Runs locally; raw terminal commands are not intercepted unless the optional shell guard is installed; MCP write scope is limited to flags.json | ![](https://badgen.net/github/last-commit/z99wE/soloknuckle) |
 | [semgrep/mcp][link_semgrep_mcp] | Run [Semgrep][link_semgrep_dev] scans on code from an MCP client | Requires Semgrep access/token policy; scope what paths the agent can read; full rule coverage may need Semgrep Teams/Enterprise | ![](https://badgen.net/github/last-commit/semgrep/mcp) |
 | [StacklokLabs/osv-mcp][link_stacklok_osv_mcp] | Query [OSV][link_osv_dev] for package/CVE data | Egress to OSV APIs; pin versions and review tool outputs before acting on them | ![](https://badgen.net/github/last-commit/StacklokLabs/osv-mcp) |
 | [safedep/vet MCP][link_safedep_vet_mcp] | Vet npm/PyPI-style packages for vulns and malicious patterns ([docs][link_safedep_vet_docs]) | Runs locally or via Docker; good for AI-suggested dependencies | ![](https://badgen.net/github/last-commit/safedep/vet) |
