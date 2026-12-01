@@ -213,6 +213,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 
 | Tool & resources | Category — Use for MCP | Attack vectors / notes |
 | --- | --- | --- |
+| **[Vigil community MCP attack pack][link_github_com_cholmess_vigil_community_attacks]** | Synthetic MCP prompt-injection scenarios — Eight tool-poisoning cases with a standalone Python runner for Anthropic or OpenAI-compatible models | Checks text and proposed tool calls; no tool execution. Cases are marked unverified pending live model runs |
 | **[Promptfoo MCP red team plugin][link_promptfoo_dev_docs_red_team_plugins_mcp]** | MCP red teaming — Function-call exploits, manipulation, prompt leakage, unauthorized discovery | Discovery, param injection, excessive calls, metadata injection, etc.; CI-style automation |
 | **[Promptfoo][link_github_com_promptfoo_promptfoo]** | LLM eval & red team — Prompt injection, exfiltration, RAG, RBAC, BOLA/BFLA, SSRF, SQLi, tool boundaries | Regression tests for agents/guardrails |
 | **[garak][link_github_com_nvidia_garak]** (NVIDIA) | LLM vuln scanner — Model/dialog layer around MCP workflows | Combine with MCP-specific tools |
@@ -413,3 +414,5 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+
+[link_github_com_cholmess_vigil_community_attacks]: https://github.com/cholmess/vigil-community-attacks
