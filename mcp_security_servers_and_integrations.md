@@ -276,6 +276,7 @@ These projects often combine **identity, scoring, payments (for example x402)**,
 | [KOVY/agentforge-trust-mcp][link_kovy_agentforge_trust_mcp] | MCP trust scores and policy-style recommendations before connecting | Third-party scores are heuristics—do not bypass internal approval | ![](https://badgen.net/github/last-commit/KOVY/agentforge-trust-mcp) |
 | [agentgraph-co/agentgraph][link_agentgraph_co_agentgraph] | Attestations and scanning posture signals for third-party MCP servers | Verify attestation roots and freshness | ![](https://badgen.net/github/last-commit/agentgraph-co/agentgraph) |
 | [vinaybhosle/agentstamp][link_vinaybhosle_agentstamp] | Agent identity stamps and reputation registry | API and payment rails; watch data residency | ![](https://badgen.net/github/last-commit/vinaybhosle/agentstamp) |
+| [IMBAwallet/agent-mcp][link_imbawallet_agent_mcp] | Ed25519 prepaid spend-only MCP + paid KYT address risk screening (`tron_usdt`, `eth`, `btc`) | Keyless docs at `/mcp/docs`, spend-only `/mcp/spend` with zero crypto-withdrawal endpoints; enforce prepaid card budget caps | ![](https://badgen.net/github/last-commit/IMBAwallet/agent-mcp) |
 
 ---
 
@@ -293,6 +294,7 @@ These projects often combine **identity, scoring, payments (for example x402)**,
 [link_aquasecurity_trivy_mcp]: https://github.com/aquasecurity/trivy-mcp
 [link_atomicchonk_roadrecon_mcp_server]: https://github.com/atomicchonk/roadrecon_mcp_server
 [link_auth0_mcp_server]: https://github.com/auth0/auth0-mcp-server
+[link_imbawallet_agent_mcp]: https://github.com/IMBAwallet/agent-mcp
 [link_awslabs_cloudtrail_mcp]: https://github.com/awslabs/mcp/tree/main/src/cloudtrail-mcp-server
 [link_awslabs_mcp_security_hub]: https://github.com/awslabs/mcp
 [link_awslabs_security_agent_mcp]: https://github.com/awslabs/mcp/tree/main/src/security-agent-mcp-server
