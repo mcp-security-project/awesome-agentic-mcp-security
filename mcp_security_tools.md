@@ -196,6 +196,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[MCP Guardian (PawelKozy)][link_github_com_pawelkozy_mcp_guardian]** | Allow/block policy — Argument conditions and rug-pull fingerprinting at the proxy. |
 | **[toolmoat][link_github_com_whitul_toolmoat]** | Lockfile pinning policy — Blocks a tool when its description or schema drifts, and blocks calls that would exfiltrate API keys. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** | YAML policy presets — Taint labels for secrets, PII, and model output, with SSRF and confused-deputy guards on the gateway path. |
+| **[AgentTaint][link_github_com_marouane2005_agenttaint]** | Provenance-aware MCP proxy — Decides ALLOW / CONFIRM / BLOCK per tool call with a Cedar policy; blocks or holds risky calls (send, fetch, run) when the recipient, URL, path or command traces back to untrusted tool output, with a readable reason for each decision. Apache-2.0 research release; benchmarks are synthetic or a small AgentDojo subset, utility cost documented. |
 
 ---
 
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_marouane2005_agenttaint]: https://github.com/Marouane2005/AgentTaint
