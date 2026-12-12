@@ -20,6 +20,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 
 | Tool & resources | Category — Use for / detects |
 | --- | --- |
+| **[ClawGuard][link_github_com_apatheticmioz_clawguard]** | Config & skills auditor - Zero-dependency Node CLI scanning agent harness configs, MCP server definitions, and SKILL.md files on disk; **detects** plaintext credentials, unpinned packages, curl-pipe-bash, hidden comment payloads, wildcard permissions, auto-approved MCP servers. Local-first, MIT, JSON/CI output. |
 | **[Cisco AI Defense MCP Scanner][link_github_com_cisco_ai_defense_mcp_scanner]** | MCP scanner (multi-engine) — Servers, tools, prompts, resources, instructions, source, dependencies; **detects** malicious tools, prompt injection, vulnerable deps, suspicious code, malicious bundles. CLI or REST API (YARA, LLM-judge, Cisco API, pip-audit, optional VirusTotal, offline JSON); some features need API keys / data egress. |
 | **[MSCC (MCP Security Command Center)][link_github_com_gensecaihq_mcpscc]** | MCP security scanner — Common MCP-specific issues; **detects** prompt injection, tool poisoning, secret exposure, other weaknesses. Dev / DevSecOps; validate maturity before enterprise. |
 | **[Secure-Hulk][link_github_com_appiumtestdistribution_secure_hulk]** | MCP config & tool scanner — Config review, reports; **detects** prompt injection, tool poisoning, cross-origin escalation, exfiltration, toxic flows, privilege escalation, cross-resource risks. JSON/HTML reports; whitelist support; early-stage project. |
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_apatheticmioz_clawguard]: https://github.com/ApatheticMioz/clawguard
