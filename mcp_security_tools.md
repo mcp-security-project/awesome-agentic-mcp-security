@@ -162,6 +162,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** | MCP and A2A security gateway — Policy check, taint scan, sandbox, and Sigstore-signed audit on each tool call. Apache 2.0. Sandbox backends include Docker, Firecracker, and WASM. |
 
 ---
+| **[txguard][link_github_com_aniketatgithub_txguard]** | MCP proxy firewall + flight recorder — Blocks rug pulls, new tools, and secret egress before forwarding; journals agent file and database changes outside the workspace for verified undo with conflict detection. MIT; new project. |
 
 ## MCP Policy Engines
 
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_aniketatgithub_txguard]: https://github.com/aniketatgithub/txguard
