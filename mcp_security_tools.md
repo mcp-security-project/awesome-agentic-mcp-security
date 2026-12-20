@@ -88,6 +88,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-tool-poisoning-scanner][link_github_com_hem1700_mcp_tool_poisoning_scanner]** | Tool-definition auditor — Collects MCP `tools/list` output, Python and TypeScript tool schemas, or raw JSON, then runs heuristic, optional LLM-judge, anomaly, taint-graph, and sandboxed behavioral checks. JSON, SARIF, or Markdown for CI. MIT. Offline by default; the behavioral prober executes tools. |
 | **[mcpmoat][link_github_com_ducarv_mcpmoat]** | Offline MCP config and tool scanner — Finds Claude Code, Cursor, and Codex servers and checks tool poisoning, shadowing, rug pulls, plaintext secrets, unpinned packages, insecure URLs, and typosquats. JSON and CI exit codes. Apache 2.0. Optional `--llm` sends tool names and descriptions off the machine. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** (PyPI `mcpkernel`; [docs][link_piyushptiwari1_github_io_mcpkernel]) | MCP and A2A security gateway with a scan CLI — Tool-description poisoning, skill audits, config discovery, taint checks for secrets and PII, and YAML policy validation. Apache 2.0. |
+| **[raivana][link_github_com_michaelcgood_raivana]** | Session taint policy — Finds MCP server combinations in client configs that complete the lethal trifecta (private data, untrusted input, egress) and blocks the completing call via a fail-closed Claude Code hook, Cedar/Rego, or an AuthZEN decision point; Apache 2.0. |
 
 ---
 
@@ -408,6 +409,7 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_kphatak001_mcpfw]: https://github.com/kphatak001/mcpfw
 [link_github_com_pawelkozy_mcp_guardian]: https://github.com/PawelKozy/mcp-guardian
 [link_github_com_whitul_toolmoat]: https://github.com/Whitul/toolmoat
+[link_github_com_michaelcgood_raivana]: https://github.com/michaelcgood/raivana
 [link_github_com_hem1700_mcp_tool_poisoning_scanner]: https://github.com/Hem1700/mcp-tool-poisoning-scanner
 [link_github_com_ducarv_mcpmoat]: https://github.com/Ducarv/mcpmoat
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
