@@ -43,6 +43,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[MCPSec][link_github_com_mcp_shark_mcpsec]** | OWASP MCP + Agentic AI compliance audits — CLI or MCP server mode; SARIF output and CI gating; maps to FastMCP security baseline. **Not** the same project as [mcpsec (fuzzing)][link_github_com_manthanghasadiya_mcpsec]. |
 | **[@piiiico/mcpaudit][link_github_com_piiiico_mcpaudit]** | MCP server SAST — Shell injection, path traversal, SSRF, SQLi, hardcoded secrets, missing auth across Node/Python/Rust/Go; `npx @piiiico/mcpaudit owner/repo`; validated against real MCP CVEs. |
 | **[skill-audit-mcp][link_github_com_eltociear_skill_audit_mcp]** | Static scanner for MCP servers, agent skills, and plugins — 17 attack patterns; SARIF → GitHub Code Scanning; CLI, GitHub Action, Docker, and MCP server modes; official MCP Registry entry. |
+| **[SkillPreflight][link_github_com_agent_contracts_skill_preflight]** | Static review of MCP configs bundled with agent skills — flags unpinned launcher packages, shell commands and hardcoded credentials without starting servers. CLI and GitHub Action; JSON/SARIF; MIT. |
 | **[agent-bom][link_github_com_msaad00_agent_bom]** | Agent supply-chain scanner — CVEs, SBOMs, MCP client discovery, blast-radius mapping; OWASP LLM, MITRE ATLAS, NIST AI RMF crosswalks. |
 | **[inkog-mcp][link_github_com_inkog_io_inkog_mcp]** | Pre-flight agent/MCP scanner — 20+ framework coverage; OWASP LLM Top 10 and EU AI Act theme mapping. |
 | **[mcp-fence][link_github_com_daoyuanli2816_mcp_fence]** (PyPI `mcp-fence`) | Local-first scanner + fuzzer — Static config analysis, live stdio inspection, schema-aware fuzzing, Docker sandbox; JSON/SARIF/HTML; optional local LLM judge (Ollama); Apache 2.0. |
@@ -302,6 +303,7 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_bebravebekind_mcpskills_server]: https://github.com/BeBraveBeKind/mcpskills-server
 [link_github_com_daoyuanli2816_mcp_fence]: https://github.com/DaoyuanLi2816/mcp-fence
 [link_github_com_eltociear_skill_audit_mcp]: https://github.com/eltociear/skill-audit-mcp
+[link_github_com_agent_contracts_skill_preflight]: https://github.com/agent-contracts/skill-preflight
 [link_github_com_eqtylab_mcp_guardian]: https://github.com/eqtylab/mcp-guardian
 [link_github_com_behrensd_mcp_firewall]: https://github.com/behrensd/mcp-firewall
 [link_github_com_inkog_io_inkog_mcp]: https://github.com/inkog-io/inkog-mcp
