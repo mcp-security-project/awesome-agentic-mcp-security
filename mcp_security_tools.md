@@ -88,6 +88,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-tool-poisoning-scanner][link_github_com_hem1700_mcp_tool_poisoning_scanner]** | Tool-definition auditor — Collects MCP `tools/list` output, Python and TypeScript tool schemas, or raw JSON, then runs heuristic, optional LLM-judge, anomaly, taint-graph, and sandboxed behavioral checks. JSON, SARIF, or Markdown for CI. MIT. Offline by default; the behavioral prober executes tools. |
 | **[mcpmoat][link_github_com_ducarv_mcpmoat]** | Offline MCP config and tool scanner — Finds Claude Code, Cursor, and Codex servers and checks tool poisoning, shadowing, rug pulls, plaintext secrets, unpinned packages, insecure URLs, and typosquats. JSON and CI exit codes. Apache 2.0. Optional `--llm` sends tool names and descriptions off the machine. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** (PyPI `mcpkernel`; [docs][link_piyushptiwari1_github_io_mcpkernel]) | MCP and A2A security gateway with a scan CLI — Tool-description poisoning, skill audits, config discovery, taint checks for secrets and PII, and YAML policy validation. Apache 2.0. |
+| **[kasparovabi/semgrep-rules][link_github_com_kasparovabi_semgrep_rules]** | Semgrep rules for MCP server source — Flags TypeScript MCP HTTP transports created without `enableDnsRebindingProtection`, Python transports with the protection turned off, Host/Origin middleware that skips some HTTP methods, and Python or TypeScript tool handlers whose path argument reaches a file call without an allowed-directory check. Also loopback CORS and SQL read-only keyword denylists. Each class comes from a published advisory and has tests. Heuristic; taint rules follow data within one function only. MIT. |
 
 ---
 
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_kasparovabi_semgrep_rules]: https://github.com/kasparovabi/semgrep-rules
