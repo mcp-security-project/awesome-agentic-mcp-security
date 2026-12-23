@@ -88,7 +88,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-tool-poisoning-scanner][link_github_com_hem1700_mcp_tool_poisoning_scanner]** | Tool-definition auditor — Collects MCP `tools/list` output, Python and TypeScript tool schemas, or raw JSON, then runs heuristic, optional LLM-judge, anomaly, taint-graph, and sandboxed behavioral checks. JSON, SARIF, or Markdown for CI. MIT. Offline by default; the behavioral prober executes tools. |
 | **[mcpmoat][link_github_com_ducarv_mcpmoat]** | Offline MCP config and tool scanner — Finds Claude Code, Cursor, and Codex servers and checks tool poisoning, shadowing, rug pulls, plaintext secrets, unpinned packages, insecure URLs, and typosquats. JSON and CI exit codes. Apache 2.0. Optional `--llm` sends tool names and descriptions off the machine. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** (PyPI `mcpkernel`; [docs][link_piyushptiwari1_github_io_mcpkernel]) | MCP and A2A security gateway with a scan CLI — Tool-description poisoning, skill audits, config discovery, taint checks for secrets and PII, and YAML policy validation. Apache 2.0. |
-| **[Beacon Firewall][link_github_com_beaconfirewall_beacon]** | Local agent firewall / MCP stdio proxy: Pure-Rust deterministic information-flow control; holds tainted exfiltration and out-of-scope tool calls before execution, ~1.0 ms median, zero AI model, offline; sealed 600-session blind benchmark with `make verify`. |
+| **[Beacon Firewall][link_github_com_beaconfirewall_beacon]** | Offline AI firewall for AI agents and MCP tools in pure Rust, about 0.26 ms per check, 100% local. Caught 74/80 AgentDojo attacks (92.5%) on public benchmarks. |
 
 ---
 
