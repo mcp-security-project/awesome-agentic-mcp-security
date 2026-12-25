@@ -88,6 +88,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-tool-poisoning-scanner][link_github_com_hem1700_mcp_tool_poisoning_scanner]** | Tool-definition auditor — Collects MCP `tools/list` output, Python and TypeScript tool schemas, or raw JSON, then runs heuristic, optional LLM-judge, anomaly, taint-graph, and sandboxed behavioral checks. JSON, SARIF, or Markdown for CI. MIT. Offline by default; the behavioral prober executes tools. |
 | **[mcpmoat][link_github_com_ducarv_mcpmoat]** | Offline MCP config and tool scanner — Finds Claude Code, Cursor, and Codex servers and checks tool poisoning, shadowing, rug pulls, plaintext secrets, unpinned packages, insecure URLs, and typosquats. JSON and CI exit codes. Apache 2.0. Optional `--llm` sends tool names and descriptions off the machine. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** (PyPI `mcpkernel`; [docs][link_piyushptiwari1_github_io_mcpkernel]) | MCP and A2A security gateway with a scan CLI — Tool-description poisoning, skill audits, config discovery, taint checks for secrets and PII, and YAML policy validation. Apache 2.0. |
+| **[MCP-Seal][link_github_com_kentsmallt_mcp_seal]** | MCP tool-manifest auditor — Runs 16 deterministic rules over an MCP `tools/list` manifest (tool-description poisoning, hidden Unicode), writes a canonical RFC 8785 SHA-256 digest per tool, and compares a later live manifest against a sealed receipt to flag silent tool-description changes (rug pulls). Optional Arweave receipt and Nosana job spec. Python stdlib, MIT. |
 
 ---
 
@@ -250,6 +251,7 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_armorerlabs_armorer_guard]: https://github.com/ArmorerLabs/Armorer-Guard
 [link_github_com_cmpxchg16_mcp_ethical_hacking]: https://github.com/cmpxchg16/mcp-ethical-hacking
 [link_github_com_kapilduraphe_mcp_watch]: https://github.com/kapilduraphe/mcp-watch
+[link_github_com_kentsmallt_mcp_seal]: https://github.com/kentsmallt/mcp-seal
 [link_github_com_lazymac2x_mcpwatch]: https://github.com/lazymac2x/mcpwatch
 [link_github_com_makalin_securemcp]: https://github.com/makalin/SecureMCP
 [link_github_com_mcp_defender_mcp_defender]: https://github.com/MCP-Defender/MCP-Defender
