@@ -160,6 +160,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[MCP Guardian (PawelKozy)][link_github_com_pawelkozy_mcp_guardian]** | Security proxy — Aggregates servers, enforces allow/block policy, fingerprints tools for rug pulls, and writes JSON audit logs. MIT; early-stage. Distinct from [MCP Guardian (eqtylab)][link_github_com_eqtylab_mcp_guardian] and [mcp-guardian (rudraneel93)][link_github_com_rudraneel93_mcp_guardian]. |
 | **[toolmoat][link_github_com_whitul_toolmoat]** | Runtime MCP firewall — Pins tool definitions and blocks description or schema changes, scans live descriptions and tool output, and stops calls that would send API keys out. `wrap` routes configured stdio servers through the proxy. MIT. No cloud dependency. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** | MCP and A2A security gateway — Policy check, taint scan, sandbox, and Sigstore-signed audit on each tool call. Apache 2.0. Sandbox backends include Docker, Firecracker, and WASM. |
+| **[SUNGLASSES][link_github_com_sunglasses_dev_sunglasses]** (PyPI: `sunglasses`) | Local input firewall with an MCP server, a stdio proxy and a Claude Code hook — Scans text, files and MCP tool metadata before an agent reads them for prompt injection, tool poisoning, credential exfiltration, encoding smuggling and memory poisoning; MIT; beta. |
 
 ---
 
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_sunglasses_dev_sunglasses]: https://github.com/sunglasses-dev/sunglasses
