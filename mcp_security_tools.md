@@ -112,6 +112,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 
 | Tool & resources | Category — Summary |
 | --- | --- |
+| **[AgentLeak][link_github_com_yagobski_agentleak]** | Stdio MCP privacy proxy and trace auditor — `agentleak proxy` allows, redacts or blocks tool-call arguments under a configured flow policy; hash-chained decision evidence, optional response inspection and Ed25519 signing. MIT Python SDK/CLI also audits recorded tool calls, memory and inter-agent messages for sensitive data; detection depends on policy, detector and trace coverage. |
 | **[Lasso MCP Gateway][link_github_com_lasso_security_mcp_gateway]** | MCP gateway — Centralize lifecycle, intercept, sanitize, scan before load; single control point for many servers. Enterprise / governed connections. |
 | **[Agent Wall][link_github_com_agent_wall_agent_wall]** | MCP firewall / policy proxy — YAML policy on tool calls and responses; block dangerous reads, shell, exfiltration, risky chains. Client–server middle; local IDE workflows. |
 | **[MCP Action Firewall][link_github_com_starskrime_mcp_action_firewall]** | Human-approval / transparent proxy — OTP approval for dangerous tool calls; circuit breaker for high-impact actions. Demos / local; validate before enterprise. |
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_yagobski_agentleak]: https://github.com/yagobski/agentleak
