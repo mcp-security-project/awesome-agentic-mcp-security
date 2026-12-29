@@ -142,6 +142,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-audit (P4ST4S)][link_github_com_p4st4s_mcp_audit]** | Transparent MCP audit proxy — Signed JSONL/SQLite evidence, redaction, tool policy, rate limits, dashboard, Prometheus, and OTLP export; Apache 2.0. Distinct from the scanner projects with the same name. |
 | **[BlueRock OSS][link_github_com_bluerock_io_bluerock]** | Python MCP runtime sensor — Zero-code-change telemetry for tool/resource calls, sessions, transports, and module imports with SHA-256 evidence emitted as NDJSON; Apache 2.0; pre-1.0. |
 | **[ToolHive][link_github_com_stacklok_toolhive]** | MCP runtime platform — Runs each server in an isolated container, enforces OIDC authentication and Cedar authorization, and emits audit logs and OpenTelemetry. Apache 2.0. Fleet RBAC compilation is a Stacklok Enterprise feature; Cedar policies are in the open-source gateway. |
+| **[Cantainer][link_github_com_cantainer_cantainer]** | MCP process sandbox — Runs stdio MCP servers as native processes with declared filesystem and network permissions enforced by Landlock/seccomp on Linux; supports signed OCI packages. MIT OR Apache-2.0; experimental and unaudited. |
 | **[Kuadrant MCP Gateway][link_github_com_kuadrant_mcp_gateway]** | Envoy-based MCP gateway — Aggregates servers and attaches Istio/Kuadrant policy for authentication, per-tool and per-prompt authorization, rate limits, and token exchange. Apache 2.0. |
 | **[GreenGateway][link_github_com_greenhat_security_greengateway]** | Self-hosted API and MCP gateway — JWT/OIDC, RBAC, deny-by-default firewall rules, shadow mode, egress allowlists, audit logs, and an admin UI. Apache 2.0; early-stage. |
 | **[mcp-firewall (ressl)][link_github_com_ressl_mcp_firewall]** | MCP security gateway — YAML and per-agent RBAC, injection and chain detection, SSRF egress control, human approval, response scanning, and signed audit logs; includes a pre-deployment scan via [mcpwn (ressl)][link_github_com_ressl_mcpwn]. AGPL-3.0. Distinct from [behrensd/mcp-firewall][link_github_com_behrensd_mcp_firewall]. |
@@ -413,3 +414,4 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_cantainer_cantainer]: https://github.com/cantainer/cantainer
