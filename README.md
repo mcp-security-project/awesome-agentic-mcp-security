@@ -125,6 +125,7 @@ See `mcp_security_tools.md` for
 - MCP scanners, 
 - runtime monitoring/policy options, and 
 - hardening utilities (with deployment notes and safety warnings).
+- [Alook Claude Code Guardrails Builder](https://alook.ai/tools/claude-code-guardrails-builder) - Free browser-local generator for Claude Code `settings.json` deny rules and PreToolUse security hooks (by [Alook](https://github.com/alookai/alook), Apache-2.0).
 
 ## MCP security servers and integrations
 
