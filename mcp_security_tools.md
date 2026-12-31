@@ -88,6 +88,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | **[mcp-tool-poisoning-scanner][link_github_com_hem1700_mcp_tool_poisoning_scanner]** | Tool-definition auditor — Collects MCP `tools/list` output, Python and TypeScript tool schemas, or raw JSON, then runs heuristic, optional LLM-judge, anomaly, taint-graph, and sandboxed behavioral checks. JSON, SARIF, or Markdown for CI. MIT. Offline by default; the behavioral prober executes tools. |
 | **[mcpmoat][link_github_com_ducarv_mcpmoat]** | Offline MCP config and tool scanner — Finds Claude Code, Cursor, and Codex servers and checks tool poisoning, shadowing, rug pulls, plaintext secrets, unpinned packages, insecure URLs, and typosquats. JSON and CI exit codes. Apache 2.0. Optional `--llm` sends tool names and descriptions off the machine. |
 | **[MCPKernel][link_github_com_piyushptiwari1_mcpkernel]** (PyPI `mcpkernel`; [docs][link_piyushptiwari1_github_io_mcpkernel]) | MCP and A2A security gateway with a scan CLI — Tool-description poisoning, skill audits, config discovery, taint checks for secrets and PII, and YAML policy validation. Apache 2.0. |
+| **[mcp-skill-guard][link_github_com_kairin666_mcp_skill_guard]** ([offline viewer][link_kairin666_github_io_mcp_skill_guard]) | Pre-install static scanner and sanitizer (zero runtime deps, Python 3.10+) — Scans `SKILL.md`, `AGENTS.md`, `CLAUDE.md`, `.cursorrules`, and `mcp.json` with 30 rules mapped to OWASP LLM Top 10:2025; **detects** zero-width / Trojan Source bidi / Unicode Tag block smuggling, prompt injection, cross-tool shadowing, pipe-to-shell, unpinned `npx`/`uvx`, plaintext env secrets, broad filesystem roots, and Markdown image exfiltration. CLI (`scan`, `sanitize`, `rules`), Trust Grade (A–F), JSON/Markdown/SARIF 2.1.0, GitHub Action, and offline browser scanner. MIT; no cloud, no telemetry. |
 
 ---
 
@@ -413,3 +414,5 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_github_com_piyushptiwari1_mcpkernel]: https://github.com/piyushptiwari1/mcpkernel
 [link_piyushptiwari1_github_io_mcpkernel]: https://piyushptiwari1.github.io/mcpkernel/
 [link_github_com_david_wu1119_mcpguard]: https://github.com/David-Wu1119/mcpguard
+[link_github_com_kairin666_mcp_skill_guard]: https://github.com/Kairin666/mcp-skill-guard
+[link_kairin666_github_io_mcp_skill_guard]: https://kairin666.github.io/mcp-skill-guard/
