@@ -168,6 +168,7 @@ For MCP servers that expose **external security products** (Semgrep, Burp, Shoda
 | Tool & resources | Category — Use for MCP |
 | --- | --- |
 | **[Agent Wall][link_github_com_agent_wall_agent_wall]** | YAML policy on MCP traffic — Local/proxy tool + response enforcement; workstations, early governance. |
+| **[GUARDS.md][link_github_com_framerslab_guards_md]** | Repository policy for local stdio servers — mcp-guards checks file paths in tool calls and redacts secrets from replies. |
 | **[Lasso MCP Gateway][link_github_com_lasso_security_mcp_gateway]** | Gateway policy & sanitization — Centralized policy, lifecycle, sensitive data; enterprise control point. |
 | **[MCP Action Firewall][link_github_com_starskrime_mcp_action_firewall]** | Approval-based policy — Human confirmation for dangerous actions when allow/deny isn’t enough. |
 | **[mcp-firewall][link_github_com_behrensd_mcp_firewall]** | YAML deny/allow on MCP traffic — Deterministic local proxy; secret-leak scanning built in. |
@@ -260,6 +261,7 @@ Open-source stacks for MCP audit telemetry, tool-call tracing, and security-adja
 [link_marketplace_visualstudio_com_agentity_mcp_audit_extension]: https://marketplace.visualstudio.com/items?itemName=Agentity.mcp-audit-extension
 [link_github_com_adudley78_mcp_audit]: https://github.com/adudley78/mcp-audit
 [link_github_com_agent_wall_agent_wall]: https://github.com/agent-wall/agent-wall
+[link_github_com_framerslab_guards_md]: https://github.com/framerslab/guards.md
 [link_github_com_antgroup_mcp_security]: https://github.com/antgroup/MCP-Security
 [link_github_com_appiumtestdistribution_secure_hulk]: https://github.com/AppiumTestDistribution/secure-hulk
 [link_github_com_cisco_ai_defense_mcp_scanner]: https://github.com/cisco-ai-defense/mcp-scanner
